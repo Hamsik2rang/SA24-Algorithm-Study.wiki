@@ -57,11 +57,11 @@
 만약 참여자 중 기본적인 프로그래밍 언어 학습을 목표로 하는 경우, **매 주차 토요일**에 올라오는 강의 자료를 통해 학습할 수 있습니다.
 
 학습 페이지는 다음과 같습니다.  
-- [**C 학습 페이지**](링크 넣기)  
-- [**C++ 학습 페이지**](링크 넣기)  
-- [**C# 학습 페이지**](링크 넣기)  
-- [**Java 학습 페이지**](링크 넣기)  
-- [**Python 학습 페이지**](링크 넣기)  
+- [**C 학습 페이지**](https://github.com/Hamsik2rang/SA24-Algorithm-Study/tree/main/Language_Study/C)  
+- [**C++ 학습 페이지**](https://github.com/Hamsik2rang/SA24-Algorithm-Study/tree/main/Language_Study/C%2B%2B)  
+- [**C# 학습 페이지**](https://github.com/Hamsik2rang/SA24-Algorithm-Study/tree/main/Language_Study/C%23)  
+- [**Java 학습 페이지**](https://github.com/Hamsik2rang/SA24-Algorithm-Study/tree/main/Language_Study/JAVA)  
+- [**Python 학습 페이지**](https://github.com/Hamsik2rang/SA24-Algorithm-Study/tree/main/Language_Study/Python)  
   
 *(다만 본 페이지들은 **알고리즘 스터디를 위한 기본 문법 학습**을 목표로 하므로 모든 문법을 익히는 데에는 적합하지 않을 수 있습니다. 학습 페이지에 소개되지 않은 문법 중 설명을 원하는 문법이 있을 경우 **스터디 단체 카카오톡**을 통해 문의 부탁드립니다.)*
   
