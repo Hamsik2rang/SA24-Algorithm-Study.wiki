@@ -49,7 +49,7 @@
 ([**문제 풀이와 채점 방법**](https://github.com/Hamsik2rang/SA24-Algorithm-Study/wiki/%EB%AC%B8%EC%A0%9C-%ED%92%80%EC%9D%B4%EC%99%80-%EC%B1%84%EC%A0%90-%EB%B0%A9%EB%B2%95) 및 [**문제를 업로드하는 방법**](https://github.com/Hamsik2rang/SA24-Algorithm-Study/wiki/%EB%AC%B8%EC%A0%9C-%EC%97%85%EB%A1%9C%EB%93%9C-%EB%B0%A9%EB%B2%95)은 다음을 참고합니다.)
   
 문제 풀이에 성공한 경우 익일 [**스코어보드**]()에 해결한 난이도에 비례한 ⭐️를 획득할 수 있습니다.  
-*(스터디 종료 시점에 그룹별로 가장 많은 별을 획득한 사람은 깜짝 선물이 있을 수 있..을지도?)*  
+*(스터디 종료 시점에 그룹-재학생/신입생-별로 가장 많은 별을 획득한 사람은 깜짝 선물이 있을 수 있..을지도?)*  
   
 매일 업로드된 **코드를 서로 리뷰**하여 **문제 풀이에 대한 질문이나 조언**을 **코멘트(Comment)** 를 통해 남길 수 있습니다.  
 ([**코드 리뷰(Code Review) 방법**](https://github.com/Hamsik2rang/SA24-Algorithm-Study/wiki/%EC%BD%94%EB%93%9C-%EB%A6%AC%EB%B7%B0-%EB%B0%A9%EB%B2%95)은 다음을 참고합니다.)
