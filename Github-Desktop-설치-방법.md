@@ -58,8 +58,8 @@ Git은 일반적으로 **터미널**(검은 화면에 이상한 명령어 잔뜩
 ![](https://github.com/Hamsik2rang/SA24-Algorithm-Study/blob/main/Image_WIKI/Install_GIt_Desktop/15.PNG?raw=true)  
   
 ### 5. 깃 클라이언트 화면 좌측 하단의 `Summary` 란에 **커밋 메시지**를 작성합니다.
-![](https://github.com/Hamsik2rang/SA24-Algorithm-Study/blob/main/Image_WIKI/Install_GIt_Desktop/16.PNG?raw=true) 
-** 커밋 메시지(Commit Message)란, 커밋을 진행할 때 해당 커밋이 어떠한 작업에 대한 커밋인지 알리는 용도로 작성하는 메모를 말합니다.**
-** 커밋(Commit)은 작업자가 작업한 여러 파일들을 서버 레포지토리에 업로드하기 위해 한 데 모아 포장하는 것을 말합니다.**
-우리가 누군가에게 택배를 보낼 때 박스 안에 보낼 물건들을 차곡차곡 넣은 후 박스를 포장하고 안의 물건이 어떤 물건인지 작성하는 것을 상상해 보세요.  
-이 때 박스에 물건(작업한 파일들)
+![](https://github.com/Hamsik2rang/SA24-Algorithm-Study/blob/main/Image_WIKI/Install_GIt_Desktop/16.PNG?raw=true)  
+** 커밋 메시지(Commit Message)란, 커밋을 진행할 때 해당 커밋이 어떠한 작업에 대한 커밋인지 알리는 용도로 작성하는 메모를 말합니다.**  
+** 커밋(Commit)은 작업자가 작업한 여러 파일들을 서버 레포지토리에 업로드하기 위해 한 데 모아 포장하는 것을 말합니다.**  
+우리가 누군가에게 택배를 보낼 때 박스 안에 보낼 물건들을 차곡차곡 넣은 후 박스를 포장하고 안의 물건이 어떤 물건인지 작성해 스티커를 붙이는 것을 상상해 보세요.  
+이 때 박스에 물건(작업한 파일들)을 담아 포장하는 것이 커밋이며, 
