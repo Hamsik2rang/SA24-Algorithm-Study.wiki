@@ -14,4 +14,4 @@ GitHub란 **분산 버전 관리 도구인 Git**을 웹 호스팅 형태로 제�
 3. **Username(닉네임 겸 아이디 - 추후 수정 가능), Email(이메일), Password(비밀번호)** 를 입력한 후 회원가입을 완료합니다.
 ![](https://github.com/Hamsik2rang/SA24-Algorithm-Study/blob/main/Image_WIKI/Register_GitHub_Tutorial/3.png?raw=true)
 4. 회원가입이 완료되었다면 **카카오톡 단체 스터디**를 통해 본인의 **Username 또는 이메일**을 큐레이터에게 알려주신 후 페이지 초대를 위해 대기해 주세요!
-스터디 페이지(레포지토리)에 초대가 완료 연락을 받으셨다면 [**Github Desktop 설치 방법**](https://github.com/Hamsik2rang/SA24-Algorithm-Study/wiki/Github-Desktop-%EC%84%A4%EC%B9%98-%EB%B0%A9%EB%B2%95)을 확인한 후 튜토리얼을 진행해 주세요.
+스터디 페이지(레포지토리) 초대 완료 연락(카카오톡 또는 이메일 안내)을 받으셨다면 [**Github Desktop 설치 방법**](https://github.com/Hamsik2rang/SA24-Algorithm-Study/wiki/Github-Desktop-%EC%84%A4%EC%B9%98-%EB%B0%A9%EB%B2%95)을 확인한 후 튜토리얼을 진행해 주세요.
