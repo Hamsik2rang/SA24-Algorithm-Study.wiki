@@ -29,7 +29,7 @@ Git은 일반적으로 **터미널**(검은 화면에 이상한 명령어 잔뜩
   
 ![](https://github.com/Hamsik2rang/SA24-Algorithm-Study/blob/main/Image_WIKI/Install_GIt_Desktop/7.PNG?raw=true)
   
-**또는 창 좌측 상단의 `File` -> `Clone Repository'를 선택하여 진행할 수 있습니다.**  
+**또는 창 좌측 상단의 `File` -> `Clone Repository`를 선택하여 진행할 수 있습니다.**  
 ![](https://github.com/Hamsik2rang/SA24-Algorithm-Study/blob/main/Image_WIKI/Install_GIt_Desktop/8.png?raw=true)  
 ![](https://github.com/Hamsik2rang/SA24-Algorithm-Study/blob/main/Image_WIKI/Install_GIt_Desktop/9.png?raw=true)  
   
