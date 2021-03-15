@@ -9,7 +9,7 @@ GitHub란 **분산 버전 관리 도구인 Git**을 웹 호스팅 형태로 제�
 ![](https://github.com/Hamsik2rang/SA24-Algorithm-Study/blob/main/Image_WIKI/Register_GitHub_Tutorial/1.png?raw=true)
   
 2. 페이지 상단의 **Sign Up(회원가입)** 을 클릭합니다.
-![]()
+![](https://github.com/Hamsik2rang/SA24-Algorithm-Study/blob/main/Image_WIKI/Register_GitHub_Tutorial/2.png?raw=true)
   
 3. **Username(닉네임 겸 아이디 - 추후 수정 가능), Email(이메일), Password(비밀번호)** 를 입력한 후 회원가입을 완료합니다.
 ![](https://github.com/Hamsik2rang/SA24-Algorithm-Study/blob/main/Image_WIKI/Register_GitHub_Tutorial/3.png?raw=true)
